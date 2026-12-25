@@ -1,0 +1,12 @@
+.vows {background:linear-gradient(#f9e3df,#f9bbb7 27%,#fff0ee 62%,#fbd3cf);overflow:clip;padding-top:48px}
+.vows h2 {font:italic 500 clamp(50px,5.6vw,86px)/.96 var(--display);position:relative;z-index:1}
+.vows p {font-style:italic;position:relative;z-index:1;margin-top:10px}
+.mandap {position:relative;overflow:hidden;height:min(58vw,95svh);min-height:425px;margin-top:10px;mask-image:linear-gradient(transparent,#000 10% 82%,transparent)}
+.couple {height:100%;width:100%;object-fit:cover;object-position:center 60%;transform-origin:50% 56%}
+.roses {position:absolute;width:32%;bottom:-14%;left:-13%;}
+.roses+.roses {left:auto;right:-13%;scale:-1 1}
+@media(max-width:760px) {
+ .mandap {height:118vw;min-height:340px}
+ .roses {width:43%;bottom:-6%;left:-19%}
+ .roses+.roses {right:-19%}
+}

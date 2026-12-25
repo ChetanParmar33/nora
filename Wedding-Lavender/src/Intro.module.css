@@ -1,0 +1,21 @@
+.intro { position:fixed;inset:0;z-index:10; overflow:hidden; isolation:isolate; user-select:none;-webkit-user-select:none; }
+.drape { position:absolute;inset:0;overflow:visible }
+.drape [data-fold] { filter:blur(clamp(6px,1.35vw,10px)) }
+.title { position:absolute; inset:8.8% 0 auto;pointer-events:none }
+.knot { position:absolute; width:min(40vw,19svh); height:17svh; transform:translate(-50%,-27%); touch-action:none;cursor:grab; filter:drop-shadow(1px 3px 2px #40032668);-webkit-tap-highlight-color:transparent }
+.knot:active { cursor:grabbing }
+.knot img{ position:absolute;pointer-events:none; }
+.knot img:first-child { left:0;top:0;width:100%;height:12.6svh;transform-origin:50% 37%;filter:brightness(1.22) saturate(.72) hue-rotate(-7deg) }
+.knot img:last-child { top:5.35svh;left:50%;transform:translateX(-50%);height:11.85svh;width:auto }
+.pull { position:absolute;top:76.4%;left:50%;transform:translateX(-50%);font:italic clamp(18px,2.85svh,28px)/1.05 var(--body);color:#5b2448;white-space:nowrap;padding:6px;min-height:44px; text-shadow:0 1px 5px #ffe7ff }
+.pull span { display:block;margin:.18em auto; width:.5em;height:.5em;border:1px solid; border-width:0 1px 1px 0;transform:rotate(45deg); animation:pull 2.4s ease-in-out infinite }
+@keyframes pull { 50%{ transform:translateY(.22em) rotate(45deg) } }
+.skip {position:absolute; bottom:max(env(safe-area-inset-bottom),1.6%);right:3%; font-size:15px;min-height:44px; padding:0 14px;color:#4a163d; background:#fff3fae8;box-shadow:0 1px 6px #58234650, inset 0 0 0 3px #fff4,inset 0 0 0 4px #85567f3a; border-radius:32px }
+.blessing {position:absolute; top:50%;left:0;right:0;transform:translateY(-50%);pointer-events:none}
+.blessing img {width:min(74vw,44svh);margin:0 auto 3svh;filter:drop-shadow(0 0 30px #fff4cc)}
+@media (max-height:540px) { .title { top:5% }.pull { top:76% }.knot {min-width:75px;min-height:60px} }
+@media (orientation:portrait) { .pull {top:78%} }
+@media(max-height:540px) and (orientation:landscape){
+ .pull {padding:2px 5px;top:74%;font-size:16px}
+ .pull span {margin:.05em auto}
+}

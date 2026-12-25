@@ -1,0 +1,4 @@
+.clock {display:flex;justify-content:center;margin:18px auto;width:min(87vw,450px);font:600 clamp(35px,8.8vw,49px)/1 var(--display);font-variant-numeric:tabular-nums}
+.clock div {position:relative;width:25%}
+.clock div+div:before {content:'';position:absolute;left:-.06em;top:.52em;width:.125em;height:.125em;transform:rotate(45deg);background:currentColor;opacity:.6}
+.clock span {display:block;font:400 clamp(14px,3.8vw,17px)/1.3 var(--body);margin-top:8px}

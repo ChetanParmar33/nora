@@ -1,0 +1,19 @@
+.night {position:relative;isolation:isolate;color:#fff3e7;padding:clamp(170px,28svh,320px) 0 0;overflow:hidden;background:linear-gradient(#efd3ea,#b68bc4 6%,#6b3a86 13%,#330f4c 22%)}
+.night h2 {margin:30px auto 12px;padding:0 16px;max-width:1100px;color:inherit;text-wrap:balance}
+.night>p {font-size:clamp(18px,1.6vw,24px)}
+.panorama {position:relative;height:clamp(545px,52vw,1000px);margin-top:12px}
+.panorama:before,.panorama:after {content:'';position:absolute;inset:-45% 0 0;background:url(/art/dusk.webp) center bottom/100% 100% no-repeat;mask-image:linear-gradient(transparent,#000 35%);z-index:-1}
+.panorama:after {inset:80% 0 0;z-index:2;background:linear-gradient(transparent,#350824cf 86%,#300621)}
+.panorama canvas {height:78%;mask-image:linear-gradient(transparent,#000 13% 88%,transparent)}
+.baraat {width:max(57vw,630px);max-width:none;position:absolute;bottom:2%;left:0;transform:none;filter:drop-shadow(0 4px 6px #24051688)}
+@media(max-width:760px){
+ .night {padding-top:205px}
+ .night h2 {font-size:52px}
+ .panorama:before {inset:-30% -53% 0}
+ .panorama {height:67svh;min-height:475px}
+ .baraat {width:118vw;bottom:4%}
+}
+@media(prefers-reduced-motion:reduce) {
+ .baraat {left:50%;transform:translateX(-50%);width:min(94%,860px)}
+ .panorama {height:clamp(320px,52vw,790px)}
+}

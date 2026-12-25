@@ -1,0 +1,23 @@
+{
+  "name": "wedding-shop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node pages.mjs && vite",
+    "build": "tsc --noEmit && node pages.mjs && vite build",
+    "test": "node --test test/shop.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "film": "node record.mjs",
+    "site": "npm run build && node site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.1"
+  }
+}

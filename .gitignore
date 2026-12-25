@@ -1,0 +1,20 @@
+# Only the shop and its designs belong to this repository. Everything else in this folder stays out.
+/*
+!/.gitignore
+!/README.md
+!/Wedding-Shop/
+!/Wedding-Panchhi/
+!/Wedding-Gathbandhan/
+!/Wedding-Nazrana/
+!/Wedding-Jheel/
+!/Wedding-Silk/
+!/Wedding-Lavender/
+node_modules/
+dist/
+site/
+.pages/
+.qa/
+.codegraph/
+.env*
+*.log
+CLAUDE.md

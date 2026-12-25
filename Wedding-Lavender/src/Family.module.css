@@ -1,0 +1,20 @@
+.wrap {background:linear-gradient(#e9d6fa,#dcc2f3 45%,#efd3ea);padding:80px 4vw 116px;overflow:clip}
+.venue {max-width:620px;margin:0 auto 90px;overflow-wrap:anywhere}
+.venue svg {display:block;width:100%;overflow:visible}
+.venue h2 {font-size:clamp(42px,11vw,66px);margin:30px 0 12px;text-wrap:balance}
+.venue p {white-space:pre-line;text-wrap:balance;font-size:19px}
+.venue a {display:inline-flex;align-items:center;min-height:50px;margin-top:20px;padding:0 1.7em;border-radius:99px;background:var(--wine);color:#fff3df;text-decoration:none;font-size:19px}
+.family {position:relative;margin:0 auto;max-width:1160px;isolation:isolate;padding-top:54px}
+.family:before {content:'';position:absolute;inset:0 -15%;background:radial-gradient(ellipse,#fff6ffaa,transparent 68%);z-index:-1}
+.family h2 {margin:13px auto 18px;text-wrap:balance}
+.family [lang] {font:500 clamp(17px,2.4vw,27px)/1.7 'Noto Serif Devanagari',serif;color:var(--wine)}
+.family p {max-width:530px;margin:10px auto 0;text-wrap:balance}
+.gathering {position:relative;width:min(100%,720px);margin:26px auto}
+.gathering img {width:100%;height:auto;filter:drop-shadow(0 8px 10px #68251427)}
+.family .signature {display:block;margin:16px auto 0;font:400 clamp(42px,8vw,66px)/1.32 var(--script);color:var(--wine)}
+@media(max-width:620px){
+  .venue {margin-bottom:38px}
+  .family h2 {font-size:46px}.family h2 em {display:block;font-size:1.3em}
+  .family p {max-width:90%}
+  .gathering {width:107%;margin-left:-3.5%}
+}

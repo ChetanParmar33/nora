@@ -1,0 +1,29 @@
+:root {
+  --ink:#42182f;--wine:#6b1135;--gold:#945b2e;
+  --display:'Cormorant Garamond',Georgia,serif;
+  --body:'Crimson Text',Georgia,serif;
+  --script:'Great Vibes',cursive;
+  font:400 100%/1.4 var(--body);color:var(--ink);text-align:center;
+  font-synthesis:none;
+}
+* { box-sizing:border-box }
+h1,h2,h3,p,figure,blockquote,fieldset { margin:0 }
+h2,h3 {color:var(--wine);font:600 clamp(36px,5.1vw,72px)/1.08 var(--display);letter-spacing:-.035em}
+h2 em,h3 em {font:400 1.05em/1.16 var(--script);letter-spacing:normal}
+p,blockquote {font-size:clamp(1rem,1.4vw,1.25rem)}
+button,input,select,textarea { font:inherit;color:inherit }
+button,a {touch-action:manipulation}
+button { border:0;background:none;cursor:pointer;padding:0;min-height:44px;min-width:44px }
+a {color:inherit;text-underline-offset:4px}
+:focus-visible {outline:3px solid #9c4b1b;outline-offset:4px}
+img {display:block;max-width:100%}
+canvas {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+small,legend {font-size:.79rem;letter-spacing:.14em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+.music {position:fixed;z-index:12;bottom:max(16px,env(safe-area-inset-bottom));left:16px;background:#fff8f0ed;border-radius:50%;display:grid;place-items:center;box-shadow:0 1px 6px #4c193d33}
+.shower {position:fixed;inset:0;overflow:hidden;z-index:11;pointer-events:none}
+.shower i {position:absolute;top:-40px;width:26px;height:26px;background:url(/art/flowers.webp) calc(var(--f)*50%) 0/300% 200%;animation:fall var(--t) var(--d) linear infinite;will-change:transform}
+@keyframes fall {from {transform:translate3d(0,0,0) scale(var(--z))}to {transform:translate3d(var(--x),110vh,0) rotate(var(--r)) scale(var(--z))}}
+@media(prefers-reduced-motion:reduce) {.shower {display:none}}
