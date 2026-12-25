@@ -13,6 +13,8 @@ Digital wedding invitations, and the shop that sells them.
 | `Wedding-Silk` | Resham, green silk and gold thread |
 | `Wedding-Lavender` | A lace veil and a garden of swings |
 
+To continue the work, start with [HANDOFF.md](HANDOFF.md).
+
 ## Run
 
 Each folder is its own project: `npm install`, then `npm run dev`.
