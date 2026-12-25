@@ -1,6 +1,6 @@
 # Builds every design, then the shop, which joins them all into Wedding-Shop/site.
 [build]
-  command = "for d in Panchhi Gathbandhan Nazrana Jheel Silk Lavender; do (cd Wedding-$d && npm ci --include=dev && npm run build) || exit 1; done; cd Wedding-Shop && npm ci --include=dev && npm run site"
+  command = "for d in Mithaas Panchhi Gathbandhan Nazrana Jheel Silk Lavender; do (cd Wedding-$d && npm ci --include=dev && npm run build) || exit 1; done; cd Wedding-Shop && npm ci --include=dev && npm run site"
   publish = "Wedding-Shop/site"
 
 [build.environment]

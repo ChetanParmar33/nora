@@ -1,6 +1,6 @@
 # Nora, the shop
 
-Main website that sells the invitation designs. Demos: `panchhi/`, `gathbandhan/`, `nazrana/`, `silk/` (Resham), `lavender/`, `jheel/`.
+Main website that sells the invitation designs. Demos: `mithaas/`, `panchhi/`, `gathbandhan/`, `nazrana/`, `silk/` (Resham), `lavender/`, `jheel/`.
 
 - Brand, WhatsApp number, price, designs, questions, reviews: `src/shop.ts`. The review section appears only when `reviews` has real ones.
 - Page layouts: `src/pages.ts`. `pages.mjs` writes them to `.pages/` (generated, do not edit).

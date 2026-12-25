@@ -10,6 +10,10 @@ export const shop = {
 // To add a design: one entry here, its site in site.mjs, its film and pictures in record.mjs.
 // mood and tone become the filters on the designs page.
 export const designs = [
+  { id: 'mithaas', name: 'Mithaas', hindi: 'मिठास', color: '#a51d4b', mood: 'Sweet', tone: 'Saffron', opens: 'Turn the flower',
+    line: 'A lotus box full of mithai, and a sweet shop behind it.',
+    about: 'Your guest turns the flower on a lotus box. Sixteen petals fold open around a plate of sweets, the laddoo in the middle bursts, and they are standing in your sweet shop.',
+    moments: [['Three laddoos weigh the date','Guests put them on a brass scale, and the day, the month and the year turn over.'],['A sweet for every function','A golden lid lifts at each stop: laddoos for the haldi, hot jalebi for the sangeet.'],['The recipe for the two of you','Four handfuls of your own story go into the pot, one line at a time.'],['Photos under silver leaf','Guests peel it off, one picture after another.']] },
   { id: 'panchhi', name: 'Panchhi', hindi: 'पंछी', color: '#0b5a64', mood: 'Playful', tone: 'Teal', opens: 'Bring them together',
     line: 'Two lovebirds, one branch and a tree that blooms when they meet.',
     about: 'He sits on one branch, she sits on the other. Your guest carries him across with a finger, they touch beaks, and every bud on the tree opens at once.',
@@ -53,6 +57,6 @@ export const questions = [
 
 export const checklist = ['Bride and groom, and how to spell both names', 'Parents’ names', 'Wedding date and time', 'Each function: name, day, time, place', 'Venue with its Google Maps link', 'Six photos', 'One line about each of you, if you like']
 
-export const demo = (id: string) => `${id}/#names=Anaya~Vihaan`
+export const demo = (id: string) => `${id}/#names=Neha~Chetan`
 export const chat = (text: string) => `https://wa.me/${shop.whatsapp}?text=${encodeURIComponent(text)}`
 export const order = (design: string) => chat(`Hello! We would like the ${design} invitation. Please tell us the next step.`)

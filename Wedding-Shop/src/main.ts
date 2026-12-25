@@ -11,7 +11,7 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches
 const root=document.documentElement
 if(root.classList.contains('arrive')){
   const curtain=$('.curtain')!,wait=(ms:number)=>new Promise(r=>setTimeout(r,ms)),picture=(u:string)=>{const i=new Image();i.src=u;return i.decode().catch(()=>{})}
-  const jobs=[document.fonts.ready,picture('art/velvet.webp'),picture('art/wide.webp'),picture('film/panchhi.jpg'),wait(700),wait(1300),wait(1900)];let n=0
+  const jobs=[document.fonts.ready,picture('art/velvet.webp'),picture('art/wide.webp'),picture('film/mithaas.jpg'),wait(700),wait(1300),wait(1900)];let n=0
   jobs.forEach(j=>void j.then(()=>curtain.style.setProperty('--done',String(++n/jobs.length))))
   const skip=new Promise(r=>curtain.addEventListener('click',r))
   void Promise.race([Promise.all(jobs).then(()=>wait(650)),wait(4000),skip]).then(async()=>{
